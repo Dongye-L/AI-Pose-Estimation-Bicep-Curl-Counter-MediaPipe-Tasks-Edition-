@@ -7,7 +7,7 @@ This repository features a real-time bicep curl counter developed using the late
 While inspired by the classic tutorial *AI Pose Estimation with Python and MediaPipe | Plus AI Gym Tracker Project*, this project performs a critical architectural migration. The original tutorial relies on the legacy `solutions.pose` API, whereas this implementation is built from the ground up using the modern **MediaPipe Tasks Python SDK**.
 
 ## 🎥 Live Demo
-![Bicep Curl Counter Demo](./demo/mediapipe_pose_realtime_arm.gif)
+![Bicep Curl Counter Demo](./mediapipe_pose_realtime_arm.gif)
 
 ---
 
